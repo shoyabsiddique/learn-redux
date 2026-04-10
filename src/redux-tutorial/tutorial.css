@@ -1,0 +1,43 @@
+.tutorial {
+	border: 1px solid var(--border);
+	padding: 18px;
+	border-radius: 12px;
+	background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.01));
+	box-shadow: var(--shadow);
+}
+.tutorial-body {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+}
+.tutorial-left {
+	flex: 1;
+}
+.tutorial-right {
+	width: 260px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	align-items: stretch;
+}
+.diagram { display:flex; align-items:center; gap:8px; margin:12px 0 }
+.box { padding:10px 14px; background:var(--code-bg); border:1px solid var(--border); border-radius:8px }
+.arrow { font-weight:700; color:var(--text-h) }
+.code-block {
+	background: linear-gradient(180deg, #071029, #0f1724);
+	color: #d1d5db;
+	padding: 12px;
+	border-radius: 8px;
+	overflow: auto;
+	max-height: 320px;
+	font-family: var(--mono);
+	font-size: 13px;
+}
+.progress { font-size:14px; color:var(--text) }
+.nav { display:flex; gap:8px }
+.nav button { flex: 1 }
+
+@media (max-width: 880px) {
+	.tutorial-body { flex-direction: column }
+	.tutorial-right { width: 100% }
+}
